@@ -5,7 +5,7 @@ go 1.26.0
 toolchain go1.27.5
 
 require (
-	github.com/spf13/afero v1.15.0
+	github.com/spf13/afero v1.16.1
 	go.k6.io/k6/v2 v2.4.0
 	golang.org/x/crypto v0.60.0
 )
